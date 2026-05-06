@@ -1,0 +1,2002 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:js='true' b:layoutsVersion='3' b:responsive='true' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+    <!-- ========== PERFORMANCE: Preconnect Hints ========== -->
+    <link href='https://fonts.googleapis.com' rel='preconnect'/>
+    <link crossorigin='crossorigin' href='https://fonts.gstatic.com' rel='preconnect'/>
+    <link href='https://cdnjs.cloudflare.com' rel='preconnect'/>
+    <link href='https://images.unsplash.com' rel='dns-prefetch'/>
+    <link href='https://bcons-solary.com' rel='dns-prefetch'/>
+
+    <meta content='width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1' name='viewport'/>
+    <meta content='#b8891e' name='theme-color'/>
+    <meta content='index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' name='robots'/>
+    <meta content='index, follow' name='googlebot'/>
+    <meta content='vi' http-equiv='content-language'/>
+
+    <b:if cond='data:view.isHomepage'>
+        <title>Bcons Solary Tân Đông Hiệp - Giá Bán, Mặt Bằng &amp; Chính Sách Mới Nhất</title>
+        <meta content='Cập nhật giá bán Bcons Solary Dĩ An Bình Dương, mặt bằng căn hộ, tiện ích và chính sách ưu đãi mới nhất. Phân tích tiềm năng đầu tư &amp; cơ hội sở hữu sớm.' name='description'/>
+        <meta content='Bcons Solary, căn hộ Dĩ An, chung cư Bình Dương, Bcons Solary giá bán, căn hộ Tân Đông Hiệp, bcons solary di an binh duong' name='keywords'/>
+
+        <!-- ========== CANONICAL ========== -->
+        <link href='https://bcons-solary-info.blogspot.com/' rel='canonical'/>
+
+        <!-- ========== OPEN GRAPH (Facebook / Zalo) ========== -->
+        <meta content='website' property='og:type'/>
+        <meta content='Bcons Solary – Căn hộ Dĩ An Bình Dương' property='og:site_name'/>
+        <meta content='Bcons Solary Tân Đông Hiệp – Giá Bán, Mặt Bằng &amp; Chính Sách 2026' property='og:title'/>
+        <meta content='Căn hộ Bcons Solary Dĩ An từ 1.2 Tỷ. Pháp lý đầy đủ, hỗ trợ vay 80%, 0% lãi suất đến khi nhận nhà. Xem mặt bằng &amp; bảng giá mới nhất.' property='og:description'/>
+        <meta content='https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-can-ho-bcons-solary-di-an-binh-duong-1.jpg' property='og:image'/>
+        <meta content='1200' property='og:image:width'/>
+        <meta content='630' property='og:image:height'/>
+        <meta content='Mặt bằng căn hộ Bcons Solary Dĩ An Bình Dương' property='og:image:alt'/>
+        <meta content='https://bcons-solary-info.blogspot.com/' property='og:url'/>
+        <meta content='vi_VN' property='og:locale'/>
+
+        <!-- ========== TWITTER CARD ========== -->
+        <meta content='summary_large_image' name='twitter:card'/>
+        <meta content='Bcons Solary – Căn hộ từ 1.2 Tỷ tại Dĩ An Bình Dương' name='twitter:title'/>
+        <meta content='Xem bảng giá, mặt bằng và chính sách ưu đãi mới nhất dự án Bcons Solary. Pháp lý đầy đủ, vay 80% không lãi đến khi nhận nhà.' name='twitter:description'/>
+        <meta content='https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-can-ho-bcons-solary-di-an-binh-duong-1.jpg' name='twitter:image'/>
+    <b:else/>
+        <title><data:view.title.escaped/> | Bcons Solary</title>
+        <meta expr:content='data:view.description' name='description'/>
+
+        <!-- Canonical cho bài viết -->
+        <b:if cond='data:view.url'>
+            <link expr:href='data:view.url.canonical' rel='canonical'/>
+        </b:if>
+
+        <!-- OG tags cho bài viết -->
+        <meta content='article' property='og:type'/>
+        <meta content='Bcons Solary – Căn hộ Dĩ An Bình Dương' property='og:site_name'/>
+        <meta expr:content='data:view.title.escaped' property='og:title'/>
+        <meta expr:content='data:view.description' property='og:description'/>
+        <meta expr:content='data:view.url.canonical' property='og:url'/>
+        <meta content='vi_VN' property='og:locale'/>
+        <meta content='summary_large_image' name='twitter:card'/>
+        <meta expr:content='data:view.title.escaped' name='twitter:title'/>
+    </b:if>
+    <b:include data='blog' name='all-head-content'/>
+    
+    <!-- Fonts: non-render-blocking (async load) -->
+    <link as='style' href='https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&amp;display=swap' onload='this.onload=null;this.rel=&apos;stylesheet&apos;' rel='preload'/>
+    <noscript><link href='https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&amp;display=swap' rel='stylesheet'/></noscript>
+
+    <!-- Font Awesome: non-render-blocking -->
+    <link as='style' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' onload='this.onload=null;this.rel=&apos;stylesheet&apos;' rel='preload'/>
+    <noscript><link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/></noscript>
+
+    <!-- Preload LCP hero image (mobile-optimized size) -->
+    <b:if cond='data:view.isHomepage'>
+        <link as='image' fetchpriority='high' href='https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=75&amp;w=800&amp;fm=webp' rel='preload'/>
+    </b:if>
+
+    <!-- ========== SCHEMA.ORG STRUCTURED DATA ========== -->
+    <!-- Schema 1: WebSite (Sitelinks Search Box) -->
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: &quot;WebSite&quot;,
+      &quot;name&quot;: &quot;Bcons Solary Tân Đông Hiệp&quot;,
+      &quot;url&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;,
+      &quot;description&quot;: &quot;Thông tin chính thức dự án căn hộ Bcons Solary Dĩ An Bình Dương: giá bán, mặt bằng, tiến độ và chính sách ưu đãi.&quot;,
+      &quot;inLanguage&quot;: &quot;vi&quot;,
+      &quot;publisher&quot;: {
+        &quot;@type&quot;: &quot;Organization&quot;,
+        &quot;name&quot;: &quot;Bcons Solary&quot;,
+        &quot;url&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;
+      }
+    }
+    </script>
+
+    <!-- Schema 2: Organization -->
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: &quot;Organization&quot;,
+      &quot;name&quot;: &quot;Bcons Solary &#8211; Khu Chung cư Tân Đông Hiệp&quot;,
+      &quot;alternateName&quot;: &quot;Bcons Solary&quot;,
+      &quot;url&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;,
+      &quot;logo&quot;: &quot;https://bcons-solary.com/wp-content/uploads/2024/11/logo-bcons-solary.png&quot;,
+      &quot;contactPoint&quot;: {
+        &quot;@type&quot;: &quot;ContactPoint&quot;,
+        &quot;telephone&quot;: &quot;+84-833-237-373&quot;,
+        &quot;contactType&quot;: &quot;sales&quot;,
+        &quot;areaServed&quot;: &quot;VN&quot;,
+        &quot;availableLanguage&quot;: &quot;Vietnamese&quot;
+      },
+      &quot;address&quot;: {
+        &quot;@type&quot;: &quot;PostalAddress&quot;,
+        &quot;streetAddress&quot;: &quot;Mặt tiền đường số 4, KP. Đồng An&quot;,
+        &quot;addressLocality&quot;: &quot;Phường Tân Đông Hiệp, TP. Dĩ An&quot;,
+        &quot;addressRegion&quot;: &quot;Bình Dương&quot;,
+        &quot;addressCountry&quot;: &quot;VN&quot;
+      },
+      &quot;sameAs&quot;: [
+        &quot;https://bcons-solary.com&quot;,
+        &quot;https://bconsgroup.vn&quot;
+      ]
+    }
+    </script>
+
+    <!-- Schema 3 &amp; 4: LocalBusiness + FAQPage (Chỉ hiện trên Trang chủ) -->
+    <b:if cond='data:view.isHomepage'>
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: [&quot;LocalBusiness&quot;, &quot;RealEstateAgent&quot;],
+      &quot;name&quot;: &quot;Bcons Solary &#8211; Căn hộ Dĩ An Bình Dương&quot;,
+      &quot;image&quot;: &quot;https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-can-ho-bcons-solary-di-an-binh-duong-1.jpg&quot;,
+      &quot;@id&quot;: &quot;https://bcons-solary-info.blogspot.com/#localbusiness&quot;,
+      &quot;url&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;,
+      &quot;telephone&quot;: &quot;+84-833-237-373&quot;,
+      &quot;priceRange&quot;: &quot;1.2 Tỷ &#8211; 1.8 Tỷ VNĐ&quot;,
+      &quot;address&quot;: {
+        &quot;@type&quot;: &quot;PostalAddress&quot;,
+        &quot;streetAddress&quot;: &quot;Mặt tiền đường số 4, KP. Đồng An&quot;,
+        &quot;addressLocality&quot;: &quot;Phường Tân Đông Hiệp, TP. Dĩ An&quot;,
+        &quot;addressRegion&quot;: &quot;Bình Dương&quot;,
+        &quot;postalCode&quot;: &quot;820000&quot;,
+        &quot;addressCountry&quot;: &quot;VN&quot;
+      },
+      &quot;geo&quot;: {
+        &quot;@type&quot;: &quot;GeoCoordinates&quot;,
+        &quot;latitude&quot;: 10.9085,
+        &quot;longitude&quot;: 106.7773
+      },
+      &quot;openingHoursSpecification&quot;: {
+        &quot;@type&quot;: &quot;OpeningHoursSpecification&quot;,
+        &quot;dayOfWeek&quot;: [&quot;Monday&quot;,&quot;Tuesday&quot;,&quot;Wednesday&quot;,&quot;Thursday&quot;,&quot;Friday&quot;,&quot;Saturday&quot;,&quot;Sunday&quot;],
+        &quot;opens&quot;: &quot;08:00&quot;,
+        &quot;closes&quot;: &quot;21:00&quot;
+      },
+      &quot;aggregateRating&quot;: {
+        &quot;@type&quot;: &quot;AggregateRating&quot;,
+        &quot;ratingValue&quot;: &quot;5&quot;,
+        &quot;reviewCount&quot;: &quot;3&quot;
+      },
+      &quot;description&quot;: &quot;Dự án căn hộ Bcons Solary tọa lạc tại Phường Tân Đông Hiệp, TP. Dĩ An, Bình Dương. Gồm 1.812 căn hộ ở và 850 căn hộ dịch vụ, diện tích từ 40m&#178; đến 63m&#178;, giá từ 1.2 tỷ đồng.&quot;
+    }
+    </script>
+
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: &quot;FAQPage&quot;,
+      &quot;mainEntity&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Vị trí chính xác của dự án Bcons Solary ở đâu?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Dự án nằm tại góc 2 mặt tiền đường, liền kề Khu công nghiệp Tân Đông Hiệp B, Phường Tân Đông Hiệp, TP. Dĩ An, tỉnh Bình Dương. Đây là vị trí cực kỳ đắc địa giúp kết nối nhanh chóng đến Quốc lộ 1K, đường Mỹ Phước - Tân Vạn và trung tâm TP.HCM.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Dự án Bcons Solary khi nào bàn giao và pháp lý hiện tại ra sao?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Dự kiến bàn giao vào năm 2027. Về pháp lý, dự án đã có giấy phép xây dựng số 664/GPXD đầy đủ, phê duyệt quy hoạch 1/500 theo Quyết định số 901/QĐ-UBND và sẽ ra Sổ hồng riêng sở hữu lâu dài cho từng căn hộ.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Các loại hình căn hộ và diện tích tại Bcons Solary?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Dự án cung cấp 1.812 căn hộ ở và 850 căn hộ dịch vụ (Studio). Diện tích linh hoạt từ 40m&#178; đến 63m&#178; (Thiết kế 1PN, 2PN). Trong đó, loại hình 2 Phòng ngủ - 2 WC là dòng sản phẩm chủ đạo.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Chính sách thanh toán và hỗ trợ vay vốn tại Bcons Solary như thế nào?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Khách hàng chỉ cần vốn tự có khoảng 20%, ngân hàng hỗ trợ vay lên đến 80% giá trị căn hộ. Đặc biệt, chủ đầu tư hỗ trợ ân hạn nợ gốc và miễn lãi suất (0%) cho đến khi nhận nhà.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Tiện ích nội khu Bcons Solary có những gì?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Dự án có hệ thống tiện ích đẳng cấp bao gồm: 3 hồ bơi tràn bờ (có khu trẻ em), trường mầm non rộng hơn 2.200m&#178;, 3 tầng khối đế thương mại siêu thị, phòng Gym/Yoga, công viên cây xanh và an ninh 24/7.&quot;
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- ========== Schema 5: ApartmentComplex ========== -->
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: &quot;ApartmentComplex&quot;,
+      &quot;name&quot;: &quot;Khu Chung cư Bcons Solary Tân Đông Hiệp&quot;,
+      &quot;alternateName&quot;: &quot;Bcons Solary&quot;,
+      &quot;url&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;,
+      &quot;description&quot;: &quot;Tổ hợp 4 tháp căn hộ cao 38 tầng tại Phường Tân Đông Hiệp, TP. Dĩ An, Bình Dương. Gồm 1.812 căn hộ ở và 850 căn dịch vụ, diện tích 40&#8211;63m&#178;, giá từ 1.2 tỷ đồng. Bàn giao Quý 3/2027.&quot;,
+      &quot;numberOfRooms&quot;: 2662,
+      &quot;floorSize&quot;: {
+        &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+        &quot;minValue&quot;: 40,
+        &quot;maxValue&quot;: 63,
+        &quot;unitCode&quot;: &quot;MTK&quot;
+      },
+      &quot;address&quot;: {
+        &quot;@type&quot;: &quot;PostalAddress&quot;,
+        &quot;streetAddress&quot;: &quot;Mặt tiền đường số 4, KP. Đồng An&quot;,
+        &quot;addressLocality&quot;: &quot;Phường Tân Đông Hiệp, TP. Dĩ An&quot;,
+        &quot;addressRegion&quot;: &quot;Bình Dương&quot;,
+        &quot;postalCode&quot;: &quot;820000&quot;,
+        &quot;addressCountry&quot;: &quot;VN&quot;
+      },
+      &quot;geo&quot;: {
+        &quot;@type&quot;: &quot;GeoCoordinates&quot;,
+        &quot;latitude&quot;: 10.9085,
+        &quot;longitude&quot;: 106.7773
+      },
+      &quot;amenityFeature&quot;: [
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;Hồ bơi tràn bờ&quot;, &quot;value&quot;: true },
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;Phòng Gym và Yoga&quot;, &quot;value&quot;: true },
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;Nhà trẻ nội khu&quot;, &quot;value&quot;: true },
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;Trung tâm thương mại&quot;, &quot;value&quot;: true },
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;Bãi đậu xe hầm&quot;, &quot;value&quot;: true },
+        { &quot;@type&quot;: &quot;LocationFeatureSpecification&quot;, &quot;name&quot;: &quot;An ninh 24/7&quot;, &quot;value&quot;: true }
+      ],
+      &quot;tourBookingPage&quot;: &quot;https://bcons-solary-info.blogspot.com/#trang-chu&quot;,
+      &quot;image&quot;: &quot;https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-can-ho-bcons-solary-di-an-binh-duong-1.jpg&quot;,
+      &quot;aggregateRating&quot;: {
+        &quot;@type&quot;: &quot;AggregateRating&quot;,
+        &quot;ratingValue&quot;: &quot;5&quot;,
+        &quot;bestRating&quot;: &quot;5&quot;,
+        &quot;worstRating&quot;: &quot;1&quot;,
+        &quot;reviewCount&quot;: &quot;3&quot;
+      },
+      &quot;review&quot;: [
+        {
+          &quot;@type&quot;: &quot;Review&quot;,
+          &quot;reviewRating&quot;: { &quot;@type&quot;: &quot;Rating&quot;, &quot;ratingValue&quot;: &quot;5&quot;, &quot;bestRating&quot;: &quot;5&quot; },
+          &quot;author&quot;: { &quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Anh Minh Tuấn&quot; },
+          &quot;reviewBody&quot;: &quot;Mình rất ấn tượng với vị trí dự án, ngay mặt tiền đường lớn, gần KCN nhưng không ồn ào. Giá bán hợp lý so với các dự án cùng khu vực. Pháp lý minh bạch, đủ điều kiện mở bán nên mình an tâm xuống tiền.&quot;,
+          &quot;datePublished&quot;: &quot;2026-03-15&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;Review&quot;,
+          &quot;reviewRating&quot;: { &quot;@type&quot;: &quot;Rating&quot;, &quot;ratingValue&quot;: &quot;5&quot;, &quot;bestRating&quot;: &quot;5&quot; },
+          &quot;author&quot;: { &quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Chị Lan Anh&quot; },
+          &quot;reviewBody&quot;: &quot;Gia đình mình đang thuê trọ gần KCN Tân Đông Hiệp, thấy Bcons Solary rất phù hợp để an cư lâu dài. Căn 2PN giá từ 1,5 tỷ, chỉ cần 20% vốn tự có là sở hữu ngay. Rất đáng để mua ở thực.&quot;,
+          &quot;datePublished&quot;: &quot;2026-03-20&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;Review&quot;,
+          &quot;reviewRating&quot;: { &quot;@type&quot;: &quot;Rating&quot;, &quot;ratingValue&quot;: &quot;5&quot;, &quot;bestRating&quot;: &quot;5&quot; },
+          &quot;author&quot;: { &quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Anh Hùng Dũng&quot; },
+          &quot;reviewBody&quot;: &quot;Bcons là chủ đầu tư uy tín, tôi đã theo dõi từ các dự án trước. Solary có tiến độ thi công tốt, pháp lý hoàn chỉnh và tiện ích nội khu đẳng cấp. Đây là dự án đáng đầu tư nhất khu vực Dĩ An hiện tại.&quot;,
+          &quot;datePublished&quot;: &quot;2026-04-01&quot;
+        }
+      ]
+    }
+    </script>
+
+    <!-- ========== Schema 6: BreadcrumbList (Trang bài viết) ========== -->
+    <b:if cond='data:view.isPost'>
+    <script type='application/ld+json'>
+    {
+      &quot;@context&quot;: &quot;https://schema.org&quot;,
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Trang chủ&quot;,
+          &quot;item&quot;: &quot;https://bcons-solary-info.blogspot.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;<data:view.title.escaped/>&quot;,
+          &quot;item&quot;: &quot;<data:view.url.canonical/>&quot;
+        }
+      ]
+    }
+    </script>
+    </b:if>
+    </b:if>
+
+    <b:skin><![CDATA[
+        :root {
+            --primary: #b8891e;
+            --primary-dark: #8c6815;
+            --primary-light: #e6c16c;
+            --white: #ffffff;
+            --black: #1a1a1a;
+            --gray-100: #f7f7f7;
+            --gray-200: #e5e5e5;
+            --gray-600: #666666;
+            --gray-900: #333333;
+            --font-main: 'Be Vietnam Pro', sans-serif;
+            --transition: all 0.3s ease;
+        }
+
+        /* Khởi tạo lại thuộc tính cơ bản */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-main); color: var(--gray-900); background-color: var(--white); line-height: 1.6; font-size: 16px; overflow-x: hidden; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        img { max-width: 100%; height: auto; display: block; }
+        ul { list-style: none; }
+        h1, h2, h3, h4, h5, h6 { font-weight: 700; color: var(--black); line-height: 1.3; }
+
+        /* Tiện ích cho Typography */
+        .section-title { text-align: center; font-size: 2.2rem; text-transform: uppercase; margin-bottom: 10px; color: var(--primary); }
+        .section-subtitle { text-align: center; color: var(--gray-600); max-width: 700px; margin: 0 auto 40px auto; font-size: 1.1rem; }
+        .text-primary { color: var(--primary); }
+
+        /* Bố cục chính */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .section-padding { padding: 80px 0; }
+        /* Đệm dưới body tránh bottom-nav-bar che nội dung */
+        body { padding-bottom: 70px; }
+        .bg-light { background-color: var(--gray-100); }
+        .bg-dark { background-color: var(--black); color: var(--white); }
+        .bg-dark .section-title { color: var(--primary); }
+        .bg-dark .section-subtitle { color: var(--gray-200); }
+
+        /* Nút bấm (Buttons) */
+        .btn { display: inline-block; padding: 12px 30px; font-size: 16px; font-weight: 600; text-transform: uppercase; border-radius: 4px; cursor: pointer; transition: var(--transition); border: none; text-align: center; }
+        .btn-primary { background-color: var(--primary); color: var(--white); }
+        .btn-primary:hover { background-color: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(184, 137, 30, 0.4); }
+        .btn-outline { background-color: transparent; border: 2px solid var(--primary); color: var(--primary); }
+        .btn-outline:hover { background-color: var(--primary); color: var(--white); }
+
+        /* Phần đầu trang (Header) */
+        .header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 10px rgba(0,0,0,0.05); transition: var(--transition); padding: 15px 0; }
+        .header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 10px; }
+        .logo i { font-size: 28px; }
+        .nav-menu { display: flex; gap: 30px; }
+        .nav-menu a { font-weight: 500; font-size: 15px; text-transform: uppercase; }
+        .nav-menu a:hover { color: var(--primary); }
+        .mobile-btn { display: none; font-size: 24px; cursor: pointer; color: var(--primary); }
+
+        /* Khu vực Form Nhận Báo Giá (Thay thế Banner) */
+        .lead-first { padding: 130px 0 60px 0; background: linear-gradient(135deg, var(--gray-100) 0%, var(--white) 100%); }
+        /* Trên desktop, body padding-bottom được ghi đè vì bottom-nav nằm giữa */
+        .seo-h1 { font-size: 2.8rem; color: var(--black); line-height: 1.3; margin-bottom: 20px; text-transform: uppercase; }
+        .lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; align-items: stretch; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); margin-top: 40px; }
+        .lead-left-img { background: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1200') center/cover no-repeat; min-height: 400px; }
+        .lead-right-form { padding: 40px; border-top: 5px solid var(--primary); display: flex; flex-direction: column; justify-content: center; }
+        
+        .form-group { margin-bottom: 15px; }
+        .form-control { width: 100%; padding: 12px 15px; border: 1px solid var(--gray-200); border-radius: 6px; font-family: inherit; font-size: 15px; transition: var(--transition); }
+        .form-control:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(184,137,30,0.1); }
+        .privacy-text { font-size: 0.8rem; color: var(--gray-600); text-align: center; margin-top: 15px; }
+        .btn-pulse { animation: pulse 2s infinite; }
+        .btn-danger { background-color: #dc3545; color: white; border:none; width: 100%; }
+        .btn-danger:hover { background-color: #c82333; color: white; transform: translateY(-2px); }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(220, 53, 69, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+        }
+
+        /* Khối Tổng quan Table */
+        .overview-table { width: 100%; border-collapse: collapse; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden; }
+        .overview-table th, .overview-table td { padding: 15px 20px; border-bottom: 1px solid var(--gray-200); text-align: left; }
+        .overview-table th { background: var(--gray-100); width: 35%; font-weight: 600; color: var(--primary-dark); }
+        .overview-table tr:last-child th, .overview-table tr:last-child td { border-bottom: none; }
+
+        /* Khối Vị trí dự án */
+        .location-content { text-align: center; max-width: 800px; margin: 0 auto 40px auto; }
+        .location-map { border-radius: 8px; overflow: hidden; height: 400px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .location-map iframe { width: 100%; height: 100%; border: none; }
+        .location-highlights { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 30px; }
+        .highlight-tag { background: var(--white); padding: 10px 20px; border-radius: 30px; font-weight: 500; font-size: 0.95rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05); color: var(--primary); border: 1px solid var(--primary-light); }
+
+        /* Khối Tiện ích */
+        .utils-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .util-card { background: var(--white); padding: 30px 20px; border-radius: 8px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: var(--transition); border-bottom: 3px solid transparent; }
+        .util-card:hover { transform: translateY(-5px); border-bottom-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .util-card i { font-size: 40px; color: var(--primary); margin-bottom: 20px; }
+        .util-card h4 { font-size: 1.2rem; margin-bottom: 10px; }
+        .util-card p { font-size: 0.95rem; color: var(--gray-600); }
+
+        /* Khối Thông tin chung (Mặt bằng, Tiến độ, Pháp lý) */
+        .info-block { margin-bottom: 60px; }
+        .info-block:last-child { margin-bottom: 0; }
+        .info-title { font-size: 1.5rem; color: var(--primary); margin-bottom: 15px; display: flex; align-items: center; gap: 10px; }
+        .info-title i { font-size: 1.2rem; }
+        .info-content { background: var(--white); padding: 30px; border-radius: 8px; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        /* === Responsive Padding Mobile === */
+        .info-content p { margin-bottom: 10px; }
+        .info-content ul { padding-left: 20px; margin-bottom: 15px; }
+        .info-content ul li { position: relative; margin-bottom: 8px; }
+        .info-content ul li::before { content: '\f058'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: -25px; color: var(--primary); }
+
+        /* Phần tử hiển thị Tin tức (Blog) */
+        .blogger-main { padding: 60px 0; background: var(--gray-100); }
+        .post-outer { background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05); margin-bottom: 30px; transition: var(--transition); display: flex; flex-direction: column; }
+        .post-outer:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+        .post-title a { color: var(--black); font-size: 1.4rem; font-weight: 700; display: block; padding: 20px 20px 10px; }
+        .post-title a:hover { color: var(--primary); }
+        .post-body { padding: 0 20px 20px; color: var(--gray-600); }
+        .post-meta { display: flex; gap: 15px; font-size: 0.85rem; color: #888; padding: 0 20px; margin-bottom: 10px; }
+
+        /* Grid Layout cho trang chủ */
+        .is-home .blog-posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .is-home .post-outer { margin-bottom: 0; height: 100%; }
+        .post-thumbnail { position: relative; width: 100%; padding-top: 66.66%; overflow: hidden; background: #eee; }
+        .post-thumbnail img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+        .post-outer:hover .post-thumbnail img { transform: scale(1.05); }
+        .post-category { position: absolute; top: 15px; left: 15px; background: var(--primary); color: var(--white); padding: 5px 15px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; z-index: 10; text-transform: uppercase; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .is-home .post-title a { font-size: 1.15rem; line-height: 1.4; padding: 15px 20px 5px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .post-desc { padding: 0 20px 20px; color: var(--gray-600); font-size: 0.95rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; flex-grow: 1; }
+        
+        @media (max-width: 992px) { .is-home .blog-posts { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { .is-home .blog-posts { grid-template-columns: 1fr; } }
+
+        /* Chân trang (Footer) */
+        .footer { background: var(--black); color: var(--gray-200); padding: 60px 0 100px; margin-top: 0; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer-col h4 { color: var(--white); font-size: 1.2rem; margin-bottom: 20px; text-transform: uppercase; position: relative; padding-bottom: 10px; }
+        .footer-col h4::after { content: ''; position: absolute; left: 0; bottom: 0; width: 40px; height: 2px; background: var(--primary); }
+        .footer-contact li { display: flex; gap: 15px; margin-bottom: 15px; }
+        .footer-contact i { color: var(--primary); font-size: 1.2rem; margin-top: 3px; }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+
+        /* Popup Form */
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; align-items: center; justify-content: center; z-index: 2000; opacity: 0; visibility: hidden; transition: var(--transition); backdrop-filter: blur(5px); }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+        .modal-content { background: var(--white); padding: 0; border-radius: 12px; width: 90%; max-width: 450px; position: relative; transform: translateY(-20px); transition: var(--transition); overflow: hidden; }
+        .modal-overlay.active .modal-content { transform: translateY(0); }
+        .modal-close { position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; color: var(--white); z-index: 2; opacity: 0.8; }
+        .modal-close:hover { opacity: 1; }
+        .modal-header { background: var(--primary); padding: 20px; text-align: center; color: var(--white); }
+        .modal-header h4 { color: var(--white); margin: 0; font-size: 1.4rem; }
+        .modal-body { padding: 30px; }
+
+        /* Bottom Navigation Bar */
+        .bottom-nav-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: #ffffff; display: flex; justify-content: space-around; align-items: center; box-shadow: 0 -2px 10px rgba(0,0,0,0.1); z-index: 1000; padding: 10px 0; border-top: 1px solid #eee; transition: var(--transition); }
+        .bottom-nav-bar .nav-item { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 0.85rem; font-weight: 600; text-decoration: none; flex: 1; text-align: center; transition: var(--transition); position: relative; }
+        
+        .bottom-nav-bar .nav-phone { color: #00a651; }
+        .bottom-nav-bar .nav-zalo { color: #0068ff; }
+        .bottom-nav-bar .nav-price { color: #dc3545; }
+
+        .bottom-nav-bar .nav-item i { font-size: 22px; transition: var(--transition); }
+        .bottom-nav-bar .nav-item:hover i { transform: translateY(-3px) scale(1.1); }
+        
+        .bottom-nav-bar .nav-phone i { animation: phoneRing 2s infinite; }
+        .bottom-nav-bar .nav-price i { animation: iconPulse 2s infinite; }
+
+        @keyframes phoneRing {
+            0%, 100% { transform: rotate(0); }
+            10%, 30%, 50% { transform: rotate(-15deg); }
+            20%, 40% { transform: rotate(15deg); }
+            60% { transform: rotate(0); }
+        }
+        @keyframes iconPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+
+        /* Gallery Nhà Mẫu */
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .gallery-item { position: relative; overflow: hidden; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); aspect-ratio: 4/3; cursor: pointer; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-caption { position: absolute; bottom: 0; left: 0; width: 100%; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white; padding: 20px; transform: translateY(100%); transition: transform 0.3s ease; font-weight: 600; font-size: 1.1rem; }
+        .gallery-item:hover .gallery-caption { transform: translateY(0); }
+
+        /* FAQ Section */
+        .faq-container { display: flex; flex-direction: column; gap: 15px; }
+        .faq-item { background: var(--white); border: 1px solid var(--gray-200); border-radius: 8px; overflow: hidden; transition: var(--transition); box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+        .faq-question { padding: 20px; font-weight: 600; font-size: 1.05rem; color: var(--black); cursor: pointer; list-style: none; position: relative; outline: none; }
+        .faq-question::-webkit-details-marker { display: none; }
+        .faq-question::after { content: '\f107'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); transition: transform 0.3s ease; color: var(--primary); }
+        details[open].faq-item { border-color: var(--primary); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        details[open].faq-item .faq-question::after { transform: translateY(-50%) rotate(180deg); }
+        details[open].faq-item .faq-question { color: var(--primary); border-bottom: 1px dashed var(--gray-200); margin-bottom: 15px; }
+        .faq-answer { padding: 0 20px 20px 20px; color: var(--gray-600); line-height: 1.6; }
+
+        @media (min-width: 769px) {
+            .bottom-nav-bar { max-width: 600px; left: 50%; transform: translateX(-50%); bottom: 20px; border-radius: 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border: 1px solid #eaeaea; padding: 12px 0; }
+            /* Desktop: body chỉ cần padding nhỏ hơn vì bottom-nav thu gọn */
+            body { padding-bottom: 20px; }
+        }
+
+        /* CSS cho các thiết bị màn hình nhỏ (Responsive) */
+        @media (max-width: 992px) {
+            .section-padding { padding: 60px 0; }
+            .section-title { font-size: 1.9rem; margin-bottom: 8px; }
+            .section-subtitle { font-size: 1rem; margin-bottom: 30px; }
+            .seo-h1 { font-size: 2rem; }
+            .lead-grid { grid-template-columns: 1fr; }
+            .lead-left-img { min-height: 250px; }
+            .utils-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer { padding: 50px 0 90px; }
+            .blogger-main { padding: 50px 0; }
+        }
+        @media (max-width: 768px) {
+            .section-padding { padding: 45px 0; }
+            .section-title { font-size: 1.6rem; margin-bottom: 6px; }
+            .section-subtitle { font-size: 0.95rem; margin-bottom: 25px; }
+            .container { padding: 0 10px; }
+            .nav-menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: var(--white); flex-direction: column; gap: 0; padding: 10px 0; box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
+            .nav-menu.active { display: flex; }
+            .nav-menu a { padding: 15px 20px; border-bottom: 1px solid var(--gray-100); }
+            .mobile-btn { display: block; }
+            .seo-h1 { font-size: 1.5rem; margin-bottom: 15px; }
+            .utils-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+            /* Form & Card padding thu nhỏ */
+            .lead-right-form { padding: 25px 20px; }
+            .info-content { padding: 20px 16px; }
+            .modal-body { padding: 20px 16px; }
+            .util-card { padding: 25px 15px; }
+            .review-card { padding: 20px 16px; }
+            .faq-question { padding: 16px 40px 16px 16px; font-size: 1rem; }
+            .faq-answer { padding: 0 16px 16px 16px; }
+            .footer { padding: 40px 0 80px; }
+            .footer-grid { gap: 25px; }
+            .blogger-main { padding: 40px 0; }
+            .overview-table th, .overview-table td { padding: 12px 14px; font-size: 0.9rem; }
+            .location-map { height: 280px; }
+        }
+        @media (max-width: 480px) {
+            .section-padding { padding: 35px 0; }
+            .section-title { font-size: 1.4rem; }
+            .section-subtitle { font-size: 0.9rem; margin-bottom: 20px; }
+            .container { padding: 0 10px; }
+            .info-content { padding: 16px 12px; }
+            .overview-table th, .overview-table td { padding: 10px 10px; font-size: 0.85rem; }
+            .overview-table th { width: 40%; }
+            .highlight-tag { padding: 8px 14px; font-size: 0.88rem; }
+            .util-card { padding: 20px 12px; }
+            .util-card i { font-size: 32px; margin-bottom: 14px; }
+            .review-card { padding: 16px 12px; }
+            .faq-question { font-size: 0.95rem; padding: 14px 36px 14px 14px; }
+            .footer { padding: 35px 0 75px; }
+            .blogger-main { padding: 30px 0; }
+        }
+
+        /* Review / Testimonials */
+        .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .review-card { background: var(--white); border-radius: 12px; padding: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border-top: 3px solid var(--primary); display: flex; flex-direction: column; gap: 15px; transition: var(--transition); }
+        .review-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .review-stars { color: #f5a623; font-size: 1.1rem; letter-spacing: 2px; }
+        .review-text { color: var(--gray-600); font-size: 0.95rem; line-height: 1.7; font-style: italic; flex-grow: 1; }
+        .review-author { display: flex; align-items: center; gap: 12px; }
+        .review-avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 800; color: white; flex-shrink: 0; }
+        .review-name { font-weight: 700; font-size: 0.95rem; color: var(--black); }
+        .review-label { font-size: 0.8rem; color: var(--gray-600); }
+        @media (max-width: 992px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
+        @media (max-width: 600px) { .reviews-grid { grid-template-columns: 1fr; gap: 16px; } }
+    ]]></b:skin>
+</head>
+<body expr:class='data:view.isHomepage ? &quot;is-home&quot; : &quot;is-post&quot;'>
+
+    <!-- Popup Modal Form (Hẹn giờ 3s) -->
+    <div class='modal-overlay' id='leadModal'>
+        <div class='modal-content'>
+            <div class='modal-close' id='closeModal'><i class='fa-solid fa-times'/></div>
+            <div class='modal-header'>
+                <h4>Tải Bảng Giá PDF Dự Án</h4>
+                <p style='margin: 5px 0 0 0; font-size: 0.9rem;'>Nhận ngay bảng giá và mặt bằng nét qua Zalo</p>
+            </div>
+            <div class='modal-body'>
+                <form action='#' class='g-sheet-form' method='POST'>
+                    <input name='Nguồn' type='hidden' value='Popup Form'/>
+                    <div class='form-group'>
+                        <input class='form-control' name='Họ Tên' placeholder='Tên của anh/chị' required='required' type='text'/>
+                    </div>
+                    <div class='form-group'>
+                        <input class='form-control' name='Số Điện Thoại' pattern='[0-9]{10}' placeholder='Số điện thoại (Có Zalo)' required='required' title='Vui lòng nhập đúng 10 số điện thoại' type='tel'/>
+                    </div>
+                    <button class='btn btn-danger btn-pulse submit-btn' style='width: 100%;' type='submit'>Nhận Bảng Giá Ngay</button>
+                    <p class='privacy-text'><i class='fa-solid fa-shield-halved'/> Cam kết bảo mật thông tin 100%, không gọi làm phiền.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class='header' id='header'>
+        <div class='container'>
+            <a class='logo' href='/'>
+                <i class='fa-solid fa-building-sun'/>
+                <span style='display:flex; flex-direction:column; line-height: 1;'>
+                    Bcons Solary
+                    <span style='font-size:10px;letter-spacing:1px;color:#333;'>TÂN ĐÔNG HIỆP</span>
+                </span>
+            </a>
+            <div class='mobile-btn' onclick='toggleMenu()'><i class='fa-solid fa-bars'/></div>
+            <nav class='nav-menu' id='nav-menu'>
+                <a href='#tong-quan'>Tổng quan</a>
+                <a href='#vi-tri'>Vị trí</a>
+                <a href='#tien-ich'>Tiện ích</a>
+                <a href='#mat-bang'>Mặt bằng</a>
+                <a href='#nha-mau'>Nhà mẫu</a>
+                <a href='#tien-do'>Tiến độ</a>
+                <a href='/search/label/tin-tuc'>Tin tức</a>
+                
+                <a class='text-primary' href='#' style='font-weight: 700;'><i class='fa-solid fa-phone'/> Hotline: 0833237373</a>
+            </nav>
+        </div>
+    </header>
+
+    <b:if cond='data:view.isHomepage'>
+        <!-- Đầu trang (Lead Capture) -->
+        <style>
+            #trang-chu { padding: 140px 0 80px 0; }
+            @media (max-width: 992px) { #trang-chu { padding: 120px 0 60px 0; } }
+            @media (max-width: 768px) { #trang-chu { padding: 100px 0 50px 0; } }
+            @media (max-width: 480px) { #trang-chu { padding: 90px 0 40px 0; } }
+        </style>
+        <section class='lead-first' id='trang-chu' style='background: linear-gradient(to bottom, rgba(26,26,26,0.85), rgba(26,26,26,0.7)), url(&quot;https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=75&amp;w=800&amp;fm=webp&quot;) center/cover no-repeat;'>
+            <div class='container' style='max-width: 750px;'>
+                <div style='text-align: center; margin-bottom: 35px;'>
+                    <h1 class='seo-h1' style='font-size: 2.4rem; color: var(--primary); margin-bottom: 15px; text-shadow: 0 2px 10px rgba(0,0,0,0.5);'>CĂN HỘ BCONS SOLARY DĨ AN</h1>
+                    <p style='color: #ffffff; font-size: 1.15rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; text-shadow: 0 2px 5px rgba(0,0,0,0.5);'>Giá dự kiến chỉ từ 1.2 Tỷ - Cơ hội đầu tư giai đoạn 1</p>
+                </div>
+                
+                <div style='background: var(--white); border-radius: 12px; padding: 35px 30px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border-top: 4px solid var(--primary);'>
+                    <h4 style='text-align: center; color: var(--black); font-size: 1.25rem; margin-bottom: 25px;'>ĐĂNG KÝ NHẬN BẢNG GIÁ &amp; MẶT BẰNG CHI TIẾT</h4>
+                    <form action='#' class='g-sheet-form' id='topContentForm' method='POST' style='display: flex; flex-direction: column; gap: 15px;'>
+                        <input name='Nguồn' type='hidden' value='Banner Form'/>
+                        <div style='display: flex; flex-wrap: wrap; gap: 15px;'>
+                            <input class='form-control' name='Họ Tên' placeholder='Nhập họ tên của anh/chị' required='required' style='flex: 1 1 250px;' type='text'/>
+                            <input class='form-control' name='Số Điện Thoại' pattern='[0-9]{10}' placeholder='Số Zalo nhận tài liệu' required='required' style='flex: 1 1 250px;' title='Vui lòng nhập đúng 10 số điện thoại' type='tel'/>
+                        </div>
+                        <button class='btn btn-danger btn-pulse submit-btn' style='width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 6px;' type='submit'>GỬI CHO TÔI TÀI LIỆU QUA ZALO</button>
+                        <p class='privacy-text' style='margin-top: 5px; margin-bottom: 0;'><i class='fa-solid fa-lock'/> Cam kết bảo mật tuyệt đối, không gọi làm phiền.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overview Section (Table Format) -->
+        <section class='section-padding' id='tong-quan'>
+            <div class='container'>
+                <h2 class='section-title'>Tổng Quan Dự Án</h2>
+                <p class='section-subtitle'>Thông tin chi tiết dự án được trình bày một cách trực quan, giúp quý khách dễ dàng hệ thống hóa các đặc điểm nổi bật.</p>
+                
+                <table class='overview-table'>
+                    <tbody>
+                        <tr>
+                            <th>Tên dự án</th>
+                            <td>Khu Chung cư Tân Đông Hiệp (Tên thương mại: Bcons Solary)</td>
+                        </tr>
+                        <tr>
+                            <th>Vị trí</th>
+                            <td>Mặt tiền đường số 4, KP. Đồng An, Phường Tân Đông Hiệp, TP. Dĩ An, Tỉnh Bình Dương</td>
+                        </tr>
+                        <tr>
+                            <th>Chủ đầu tư</th>
+                            <td>Tập đoàn Bcons (Công ty Cổ phần Nam Kiến Phước)</td>
+                        </tr>
+                        <tr>
+                            <th>Quy mô đất</th>
+                            <td>1.8 ha (17.890 m&#178;)</td>
+                        </tr>
+                        <tr>
+                            <th>Mật độ xây dựng</th>
+                            <td>Khoảng 43%</td>
+                        </tr>
+                        <tr>
+                            <th>Loại hình sản phẩm</th>
+                            <td>1.812 Căn hộ cao cấp và 850 Căn hộ dịch vụ studio (Thiết kế từ 40m&#178; - 63m&#178;)</td>
+                        </tr>
+                        <tr>
+                            <th>Pháp lý</th>
+                            <td>Quy hoạch 1/500, Giấy phép xây dựng hiện hành. Sổ hồng sở hữu lâu dài.</td>
+                        </tr>
+                        <tr>
+                            <th>Thời gian Khởi công / Bàn giao</th>
+                            <td>Khởi công từ Tháng 11/2024 &#8211; Dự kiến bàn giao vào Năm 2027</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class='section-padding bg-light' id='vi-tri'>
+            <div class='container'>
+                <h2 class='section-title'>Vị trí độc tôn - Kết nối đa chiều</h2>
+                <div class='location-content'>
+                    <p>Tọa lạc tại góc vuông 2 mặt tiền đường, liền kề KCN Tân Đông Hiệp B và dễ dàng kết nối tới QL1A, DT743, Mỹ Phước - Tân Vạn. Vị trí vàng đảm bảo tiềm năng tăng giá bền vững và giao thương thuận lợi.</p>
+                </div>
+                
+                <div class='location-map'>
+                    <!-- Placeholder for Maps Map -->
+                    <div style='width:100%; height:100%; background: url(&quot;https://bcons-solary.com/wp-content/uploads/2025/04/Hoa-do-vi-tri-solary.jpg?q=80&amp;w=1200&quot;) center/cover; position:relative; display:flex; align-items:center; justify-content:center;'>
+                    </div>
+                </div>
+
+                <div class='location-highlights'>
+                    <span class='highlight-tag'><i class='fa-solid fa-train-subway'/> Tuyến Metro Suối Tiên (15p)</span>
+                    <span class='highlight-tag'><i class='fa-solid fa-road'/> Vành đai 3</span>
+                    <span class='highlight-tag'><i class='fa-solid fa-cart-shopping'/> Vincom Dĩ An / TTTM GO!</span>
+                    <span class='highlight-tag'><i class='fa-solid fa-hospital'/> Bệnh viện Dĩ An</span>
+                    <span class='highlight-tag'><i class='fa-solid fa-industry'/> KCN Sóng Thần</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Utilities -->
+        <section class='section-padding' id='tien-ich'>
+            <div class='container'>
+                <h2 class='section-title'>Tiện Ích Nội Khu Đẳng Cấp</h2>
+                <p class='section-subtitle'>Được đầu tư bài bản với hệ thống tiện ích vượt trội, đáp ứng trọn vẹn nhu cầu sinh hoạt, giải trí và giáo dục ngay tại thềm nhà.</p>
+
+                <div class='utils-grid'>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-water-ladder'/>
+                        <h4>3 Hồ Bơi Tràn Bờ</h4>
+                        <p>Hồ bơi tiêu chuẩn Resort cùng khu vực hồ bơi dành riêng cho trẻ em, mang lại sự thư giãn tuyệt đối.</p>
+                    </div>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-seedling'/>
+                        <h4>Công Viên Cây Xanh</h4>
+                        <p>Mật độ xây dựng chỉ 43%, nhường không gian cho mảng xanh, dạo bộ và tĩnh tâm thưởng trà.</p>
+                    </div>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-school'/>
+                        <h4>Nhà Trẻ Trực Thuộc</h4>
+                        <p>Hệ thống nhà trẻ rộng 2.279 m&#178;, tạo môi trường giáo dục an toàn và hiện đại cho con em cư dân.</p>
+                    </div>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-store'/>
+                        <h4>3 Tầng Khối Đế Thương Mại</h4>
+                        <p>Gần 10.000 m&#178; sàn trung tâm thương mại, siêu thị, thỏa sức mua sắm không cần đi xa.</p>
+                    </div>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-dumbbell'/>
+                        <h4>Phòng Gym &amp; Yoga</h4>
+                        <p>Trang bị máy móc hiện đại, phục vụ nhu cầu rèn luyện sức khỏe mỗi ngày cho gia đình.</p>
+                    </div>
+                    <div class='util-card'>
+                        <i class='fa-solid fa-shield-halved'/>
+                        <h4>An Ninh Tuyệt Đối 24/7</h4>
+                        <p>Hệ thống camera giám sát thông minh, thẻ từ thang máy và lực lượng bảo vệ túc trực 24/24.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mặt Bằng & Sản Phẩm -->
+        <section class='section-padding' id='mat-bang'>
+            <div class='container'>
+                <h2 class='section-title'>Mặt bằng dự án Bcons Solary</h2>
+                <div style='text-align: center; margin-bottom: 20px;'>
+                    <img alt='Mặt bằng dự án Bcons Solary' src='https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-can-ho-bcons-solary-di-an-binh-duong-1.jpg' style='border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); max-width: 100%; height: auto;'/>
+                </div>
+                <p class='section-subtitle'>Thiết kế chú trọng lấy gió và thông thoáng tự nhiên qua 4 mặt bên ngoài, giúp các căn hộ có tầm nhìn mở rộng về mọi hướng.</p>
+                
+                <div style='margin-bottom: 40px;'>
+                    <h3 style='font-size: 1.3rem; color: var(--black); margin-bottom: 15px; text-transform: uppercase; font-weight: 800; border-bottom: 3px solid var(--primary); padding-bottom: 10px;'>MẶT BẰNG TỔNG THỂ BCONS SOLARY</h3>
+                    <p style='color: var(--gray-600); margin-bottom: 20px; line-height: 1.8;'><strong>Căn hộ chung cư Bcons Solary</strong> là một tổ hợp căn hộ dịch vụ có kiến trúc hiện đại, với 4 tháp căn hộ cao 40 tầng, được bố trí nằm xen kẽ, đảm bảo cho các căn hộ có view nhìn toàn cảnh với 2 mặt view nhìn về trung tâm TP.HCM và TTHC Dĩ An cũ.</p>
+                    <table class='overview-table'>
+                        <tbody>
+                            <tr>
+                                <th>Diện tích đất</th>
+                                <td>17.890,10 m&#178;</td>
+                            </tr>
+                            <tr>
+                                <th>Quy mô</th>
+                                <td>4 block 38 tầng + 2 tầng hầm</td>
+                            </tr>
+                            <tr>
+                                <th>Tổng số sản phẩm</th>
+                                <td>
+                                    1.812 căn hộ ở + 850 căn hộ dịch vụ + 29 căn hộ tầng trệt.<br/>
+                                    Tháp A: 610 căn hộ<br/>
+                                    Tháp B: 547 căn hộ<br/>
+                                    Tháp C &amp; D: 626 căn hộ
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Mật độ xây dựng</th>
+                                <td>43%</td>
+                            </tr>
+                            <tr>
+                                <th>Diện tích TTTM</th>
+                                <td>9.903,34 m&#178;</td>
+                            </tr>
+                            <tr>
+                                <th>Diện tích cây xanh</th>
+                                <td>3.941,79 m&#178;</td>
+                            </tr>
+                            <tr>
+                                <th>Tầng 20 (đặc biệt)</th>
+                                <td>Tầng lánh nạn kết hợp sân vườn trên cao, tầm nhìn vô cực ngắm toàn cảnh thành phố Dĩ An.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style='margin-bottom: 40px;'>
+                    <h3 style='font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; text-align: center;'>Mặt Bằng Từng Khu (AB, CD)</h3>
+                    <div style='display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;'>
+                        <!-- Khu AB -->
+                        <div style='box-shadow: 0 4px 15px rgba(0,0,0,0.1); border: 1px solid #eaeaea; border-radius: 12px; padding: 15px; background: #fff;'>
+                            <img alt='Mặt bằng Khu AB' src='https://bcons-solary.com/wp-content/uploads/2024/11/mat-bang-Bcons-Solary-7-scaled.jpg' style='border-radius: 8px; margin-bottom: 15px; width: 100%; height: auto; object-fit: contain;'/>
+                            <h4 style='text-align: center; color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;'>Mặt Bằng Khu AB</h4>
+                            <p style='color: var(--gray-600); font-size: 0.95rem; text-align: justify; margin-bottom: 0;'>Khối chung cư (Khu A+B) được bố trí theo hình chữ L dọc ranh đất phía Nam, tối ưu hướng gió và ánh sáng tự nhiên. Các căn hộ sở hữu tầm nhìn đắt giá ôm trọn tiện ích nội khu và cảnh quan khu vực.</p>
+                        </div>
+                        <!-- Khu CD -->
+                        <div style='box-shadow: 0 4px 15px rgba(0,0,0,0.1); border: 1px solid #eaeaea; border-radius: 12px; padding: 15px; background: #fff;'>
+                            <img alt='Mặt bằng Khu CD' src='https://bconsgroup.vn/wp-content/uploads/2024/11/mat-bang-lock-c-bcons-solary-1536x1074-1.jpg' style='border-radius: 8px; margin-bottom: 15px; width: 100%; height: auto; object-fit: contain;'/>
+                            <h4 style='text-align: center; color: var(--primary); margin-bottom: 10px; font-size: 1.2rem;'>Mặt Bằng Khu CD</h4>
+                            <p style='color: var(--gray-600); font-size: 0.95rem; text-align: justify; margin-bottom: 0;'>Khối thương mại dịch vụ (Khu C+D) nằm tại vị trí đắc địa, kết nối trực tiếp với trung tâm thương mại và tiện ích. Thiết kế năng động, tiện nghi, phù hợp cho nhịp sống hiện đại.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style='text-align: center;'>
+                    <a class='btn btn-primary btn-pulse' href='#' onclick='openLeadModal(); return false;' style='padding: 12px 30px; font-size: 1.1rem;'><i class='fa-solid fa-download'/> Tải Trọn Bộ Mặt Bằng HD (PDF)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pháp Lý -->
+        <section class='section-padding bg-light' id='phap-ly'>
+            <div class='container'>
+                <h2 class='section-title'><i class='fa-solid fa-shield-halved' style='margin-right: 10px;'/>Pháp Lý Bcons Solary</h2>
+                <p class='section-subtitle'>Dự án hoàn tất đầy đủ thủ tục pháp lý, đủ điều kiện ra mắt thị trường chính thức.</p>
+                <div class='info-content' style='color: var(--black);'>
+                    <p style='margin-bottom: 20px;'>Dự án chung cư Tân Đông Hiệp &#8211; Tên thương mại là <strong>Bcons Solary</strong> do Công ty CP Nam Kiến Phước làm chủ đầu tư đã hoàn tất các thủ tục pháp lý của dự án, đủ điều kiện ra mắt thị trường chính thức. Pháp lý dự án gồm có:</p>
+                    <ul style='display: flex; flex-direction: column; gap: 15px;'>
+                        <li style='display: flex; gap: 15px; align-items: flex-start;'>
+                            <span style='background: var(--primary); color: white; font-weight: 700; font-size: 0.85rem; padding: 4px 10px; border-radius: 4px; white-space: nowrap; margin-top: 2px;'>16/11/2023</span>
+                            <span>UBND Tỉnh Bình Dương <strong>Quyết định chấp thuận chủ trương đầu tư</strong> đồng thời chấp thuận nhà đầu tư số <strong>3015/QĐ-UBND</strong></span>
+                        </li>
+                        <li style='display: flex; gap: 15px; align-items: flex-start;'>
+                            <span style='background: var(--primary); color: white; font-weight: 700; font-size: 0.85rem; padding: 4px 10px; border-radius: 4px; white-space: nowrap; margin-top: 2px;'>06/03/2024</span>
+                            <span>UBND Thành phố Dĩ An <strong>Quyết định phê duyệt đồ án quy hoạch tỷ lệ 1/500</strong> khu chung cư Tân Đông Hiệp số <strong>901/QĐ-UBND</strong></span>
+                        </li>
+                        <li style='display: flex; gap: 15px; align-items: flex-start;'>
+                            <span style='background: var(--primary); color: white; font-weight: 700; font-size: 0.85rem; padding: 4px 10px; border-radius: 4px; white-space: nowrap; margin-top: 2px;'>21/02/2025</span>
+                            <span>SXD Tỉnh Bình Dương <strong>cấp phép xây dựng</strong> công trình khu chung cư Tân Đông Hiệp số <strong>664/GPXD</strong></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tiến Độ Xây Dựng -->
+        <section class='section-padding bg-light' id='tien-do'>
+            <div class='container'>
+                <h2 class='section-title'><i class='fa-solid fa-person-digging' style='margin-right: 10px;'/>Tiến Độ Xây Dựng</h2>
+                <p class='section-subtitle'>Bcons Solary đang trong giai đoạn ép cọc và làm phần móng hầm, dự kiến hoàn thiện và bàn giao nhà chính thức vào <strong>Quý 3/2027</strong>.</p>
+                <div style='display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start;'>
+                    <div>
+                        <img alt='Tiến độ xây dựng Bcons Solary tháng 9/2025' loading='lazy' src='https://bconssolary.net.vn/wp-content/uploads/2025/09/tien-do-bcons-solary-1.jpg' style='width: 100%; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.12);'/>
+                    </div>
+                    <div class='info-content' style='color: var(--black);'>
+                        <h3 style='color: var(--primary); font-size: 1.2rem; margin-bottom: 15px;'><i class='fa-regular fa-calendar-check' style='margin-right: 8px;'/>Cập nhật tiến độ</h3>
+                        <ul style='display: flex; flex-direction: column; gap: 12px;'>
+                            <li style='display: flex; gap: 12px; align-items: flex-start;'>
+                                <span style='background: var(--primary); color: white; font-weight: 700; font-size: 0.85rem; padding: 3px 10px; border-radius: 4px; white-space: nowrap; margin-top: 2px;'>Tháng 9/2025</span>
+                                <span><strong>Đang thi công hầm B1</strong></span>
+                            </li>
+                            <li style='display: flex; gap: 12px; align-items: flex-start;'>
+                                <span style='background: var(--gray-600); color: white; font-weight: 700; font-size: 0.85rem; padding: 3px 10px; border-radius: 4px; white-space: nowrap; margin-top: 2px;'>Quý 3/2027</span>
+                                <span><strong>Dự kiến bàn giao nhà</strong> chính thức cho cư dân</span>
+                            </li>
+                        </ul>
+                        <div style='margin-top: 25px; padding: 15px; background: #fff9e6; border-left: 4px solid var(--primary); border-radius: 6px;'>
+                            <p style='margin: 0; font-size: 0.95rem; color: var(--gray-900);'><i class='fa-solid fa-circle-info' style='color: var(--primary); margin-right: 8px;'/><strong>Bcons Group</strong> có kinh nghiệm 12+ năm trong ngành bất động sản với 12 dự án đã bàn giao đúng tiến độ, cam kết uy tín với cư dân Bcons Solary.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <style>
+            @media (max-width: 992px) { #tien-do .container &gt; div[style*=&#39;grid&#39;] { grid-template-columns: 1fr !important; gap: 20px !important; } }
+        </style>
+
+        <!-- Bảng Giá Tham Khảo -->
+        <section class='section-padding' id='bang-gia'>
+            <div class='container'>
+                <h2 class='section-title'>Bảng Giá Tham Khảo</h2>
+                <p class='section-subtitle'>Mức giá dự kiến vô cùng hấp dẫn cho những khách hàng tiên phong (Lưu ý: Bảng giá chỉ mang tính chất tham khảo).</p>
+        <style>
+            .price-wrapper { background: var(--white); padding: 30px; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+            @media (max-width: 768px) { .price-wrapper { padding: 20px 14px; } }
+            @media (max-width: 480px) { .price-wrapper { padding: 15px 10px; } }
+            #bang-gia table { font-size: 0.9rem; }
+            @media (max-width: 480px) { #bang-gia table { font-size: 0.82rem; } }
+            #bang-gia th, #bang-gia td { padding: 10px 8px !important; }
+            @media (max-width: 480px) { #bang-gia th, #bang-gia td { padding: 8px 6px !important; } }
+        </style>
+                <div class='price-wrapper'>
+                    <div style='overflow-x: hidden;'>
+                        <table style='width: 100%; border-collapse: collapse; font-size: 0.95rem;'>
+                            <thead>
+                                <tr style='background: var(--primary); color: white;'>
+                                    <th style='padding: 12px 8px; text-align: left; border: 1px solid #ddd;'>Loại Căn Hộ</th>
+                                    <th style='padding: 12px 8px; text-align: center; border: 1px solid #ddd;'>Diện Tích</th>
+                                    <th style='padding: 12px 8px; text-align: right; border: 1px solid #ddd;'>Giá Dự Kiến</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style='padding: 12px 8px; border: 1px solid #ddd;'><strong>Studio / 1PN</strong></td>
+                                    <td style='padding: 12px 8px; text-align: center; border: 1px solid #ddd;'>40m&#178; - 45m&#178;</td>
+                                    <td style='padding: 12px 8px; text-align: right; border: 1px solid #ddd; color: #dc3545; font-weight: bold;'>Từ 1,2 Tỷ</td>
+                                </tr>
+                                <tr style='background: #f9f9f9;'>
+                                    <td style='padding: 12px 8px; border: 1px solid #ddd;'><strong>2PN - 1WC</strong></td>
+                                    <td style='padding: 12px 8px; text-align: center; border: 1px solid #ddd;'>46m&#178; - 49m&#178;</td>
+                                    <td style='padding: 12px 8px; text-align: right; border: 1px solid #ddd; color: #dc3545; font-weight: bold;'>Từ 1,4 Tỷ</td>
+                                </tr>
+                                <tr>
+                                    <td style='padding: 12px 8px; border: 1px solid #ddd;'><strong>2PN - 2WC</strong><br/><span style='font-size: 0.85em; color: var(--gray-600);'>(Tiêu chuẩn)</span></td>
+                                    <td style='padding: 12px 8px; text-align: center; border: 1px solid #ddd;'>50m&#178; - 55m&#178;</td>
+                                    <td style='padding: 12px 8px; text-align: right; border: 1px solid #ddd; color: #dc3545; font-weight: bold;'>Từ 1,5 Tỷ</td>
+                                </tr>
+                                <tr style='background: #f9f9f9;'>
+                                    <td style='padding: 12px 8px; border: 1px solid #ddd;'><strong>2PN - 2WC</strong><br/><span style='font-size: 0.85em; color: var(--gray-600);'>(Góc)</span></td>
+                                    <td style='padding: 12px 8px; text-align: center; border: 1px solid #ddd;'>58m&#178; - 63m&#178;</td>
+                                    <td style='padding: 12px 8px; text-align: right; border: 1px solid #ddd; color: #dc3545; font-weight: bold;'>Từ 1,8 Tỷ</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div style='margin-top: 25px; text-align: center;'>
+                        <a class='btn btn-primary btn-pulse' href='#' onclick='openLeadModal(); return false;' style='padding: 12px 30px; font-size: 1.1rem;'><i class='fa-solid fa-download'/> Tải Bảng Giá Chi Tiết (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </b:if>
+    <b:if cond='data:view.isHomepage'>
+        <!-- Nhà Mẫu Section -->
+        <section class='section-padding bg-light' id='nha-mau'>
+            <div class='container'>
+                <h2 class='section-title'>Nhà Mẫu Thực Tế</h2>
+                <p class='section-subtitle'>Trải nghiệm không gian sống đẳng cấp, hiện đại qua hình ảnh nhà mẫu được thiết kế tinh tế và tối ưu công năng.</p>
+                <div style='display: flex; gap: 20px; overflow-x: auto; padding-bottom: 20px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--primary) var(--gray-200);'>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 1' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-11-copy.jpg'/>
+                    </div>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 2' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-10-copy.jpg'/>
+                    </div>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 3' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-9-copy.jpg'/>
+                    </div>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 4' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-7-copy.jpg'/>
+                    </div>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 5' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-6-copy.jpg'/>
+                    </div>
+                    <div class='gallery-item' style='flex: 0 0 85%; max-width: 500px; scroll-snap-align: center;'>
+                        <img alt='Nhà mẫu Bcons Solary 6' src='https://bcons-solary.com/wp-content/uploads/2025/04/can-B-5-copy.jpg'/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </b:if>
+
+    <b:if cond='data:view.isHomepage'>
+        <!-- FAQ Section -->
+        <section class='section-padding' id='faq' style='background-color: #fff9e6;'>
+            <div class='container'>
+                <h2 class='section-title'>Câu Hỏi Thường Gặp (FAQ)</h2>
+                <p class='section-subtitle'>Giải đáp nhanh những thắc mắc phổ biến nhất của khách hàng về dự án Bcons Solary.</p>
+                <div class='faq-container' style='max-width: 800px; margin: 0 auto;'>
+                    <details class='faq-item' name='faq'>
+                        <summary class='faq-question'>1. Vị trí chính xác của dự án Bcons Solary ở đâu?</summary>
+                        <div class='faq-answer'>
+                            <p>Dự án nằm tại góc 2 mặt tiền đường, liền kề Khu công nghiệp Tân Đông Hiệp B, Phường Tân Đông Hiệp, TP. Dĩ An, tỉnh Bình Dương. Đây là vị trí cực kỳ đắc địa giúp kết nối nhanh chóng đến Quốc lộ 1K, đường Mỹ Phước - Tân Vạn và trung tâm TP.HCM.</p>
+                        </div>
+                    </details>
+                    <details class='faq-item' name='faq'>
+                        <summary class='faq-question'>2. Dự án khi nào bàn giao và pháp lý hiện tại ra sao?</summary>
+                        <div class='faq-answer'>
+                            <p>Dự kiến bàn giao vào năm 2027. Về pháp lý, dự án đã có giấy phép xây dựng đầy đủ, phê duyệt quy hoạch 1/500 và sẽ ra Sổ hồng riêng sở hữu lâu dài cho từng căn hộ.</p>
+                        </div>
+                    </details>
+                    <details class='faq-item' name='faq'>
+                        <summary class='faq-question'>3. Các loại hình căn hộ và diện tích tại Bcons Solary?</summary>
+                        <div class='faq-answer'>
+                            <p>Dự án cung cấp 1.812 căn hộ ở và 850 căn hộ dịch vụ (Studio). Diện tích linh hoạt từ 40m&#178; đến 63m&#178; (Thiết kế 1PN, 2PN). Trong đó, loại hình 2 Phòng ngủ - 2 WC là dòng sản phẩm chủ đạo.</p>
+                        </div>
+                    </details>
+                    <details class='faq-item' name='faq'>
+                        <summary class='faq-question'>4. Chính sách thanh toán và hỗ trợ vay vốn như thế nào?</summary>
+                        <div class='faq-answer'>
+                            <p>Khách hàng chỉ cần vốn tự có khoảng 20%, ngân hàng hỗ trợ vay lên đến 80% giá trị căn hộ. Đặc biệt, chủ đầu tư hỗ trợ ân hạn nợ gốc và miễn lãi suất (0%) cho đến khi nhận nhà.</p>
+                        </div>
+                    </details>
+                    <details class='faq-item' name='faq'>
+                        <summary class='faq-question'>5. Tiện ích nội khu có những gì?</summary>
+                        <div class='faq-answer'>
+                            <p>Dự án có hệ thống tiện ích đẳng cấp bao gồm: 3 hồ bơi tràn bờ (có khu trẻ em), trường mầm non rộng hơn 2.200m&#178;, 3 tầng khối đế thương mại siêu thị, phòng Gym/Yoga, công viên cây xanh và an ninh 24/7.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </b:if>
+
+    <b:if cond='data:view.isHomepage'>
+        <!-- Review Section -->
+        <section class='section-padding' id='review' style='background: #f8f9fa;'>
+            <div class='container'>
+                <h2 class='section-title'>Khách Hàng Nói Gì?</h2>
+                <p class='section-subtitle'>Cảm nhận thực tế từ những khách hàng đã tìm hiểu và đặt mua căn hộ Bcons Solary.</p>
+                <div class='reviews-grid'>
+
+                    <div class='review-card'>
+                        <div class='review-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class='review-text'>&quot;Mình rất ấn tượng với vị trí dự án, ngay mặt tiền đường lớn, gần KCN nhưng không ồn ào. Giá bán hợp lý so với các dự án cùng khu vực. Pháp lý minh bạch, đủ điều kiện mở bán nên mình an tâm xuống tiền.&quot;</p>
+                        <div class='review-author'>
+                            <div class='review-avatar'>A</div>
+                            <div>
+                                <div class='review-name'>Anh Minh Tuấn</div>
+                                <div class='review-label'>Nhà đầu tư, Quận 9 - TP.HCM</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class='review-card'>
+                        <div class='review-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class='review-text'>&quot;Gia đình mình đang thuê trọ gần KCN Tân Đông Hiệp, thấy Bcons Solary rất phù hợp để an cư lâu dài. Căn 2PN giá từ 1,5 tỷ, chỉ cần 20% vốn tự có là sở hữu ngay. Rất đáng để mua ở thực.&quot;</p>
+                        <div class='review-author'>
+                            <div class='review-avatar'>L</div>
+                            <div>
+                                <div class='review-name'>Chị Lan Anh</div>
+                                <div class='review-label'>Công nhân kỹ thuật, Dĩ An - Bình Dương</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class='review-card'>
+                        <div class='review-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class='review-text'>&quot;Bcons là chủ đầu tư uy tín, tôi đã theo dõi từ các dự án trước. Solary có tiến độ thi công tốt, pháp lý hoàn chỉnh và tiện ích nội khu đẳng cấp. Đây là dự án đáng đầu tư nhất khu vực Dĩ An hiện tại.&quot;</p>
+                        <div class='review-author'>
+                            <div class='review-avatar'>H</div>
+                            <div>
+                                <div class='review-name'>Anh Hùng Dũng</div>
+                                <div class='review-label'>Chuyên gia BĐS, Bình Dương</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </b:if>
+
+    <!-- Tin tức dự án (Main Blogger Post Section) -->
+    <b:if cond='data:view.isHomepage'>
+        <style>
+            #tin-tuc-header { padding-top: 80px; }
+            @media (max-width: 992px) { #tin-tuc-header { padding-top: 60px; } }
+            @media (max-width: 768px) { #tin-tuc-header { padding-top: 45px; } }
+            @media (max-width: 480px) { #tin-tuc-header { padding-top: 35px; } }
+        </style>
+        <div class='container' id='tin-tuc-header'>
+            <h2 class='section-title'>Tin Tức &amp; Cập Nhật</h2>
+            <p class='section-subtitle'>Cập nhật liên tục tiến độ thi công, thông tin thị trường và chính sách bán hàng.</p>
+        </div>
+    </b:if>
+    <div class='blogger-main'>
+        <div class='container'>
+            <b:section class='main' id='main' showaddelement='yes'>
+              <b:widget id='Blog1' locked='true' title='Bài đăng trên Blog' type='Blog' version='2' visible='true'>
+                <b:widget-settings>
+                  <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+                  <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+                  <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+                  <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showAuthor'>false</b:widget-setting>
+                  <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+                  <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='timestampLabel'/>
+                  <b:widget-setting name='reactionsLabel'/>
+                  <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+                  <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+                  <b:widget-setting name='showLabels'>true</b:widget-setting>
+                  <b:widget-setting name='showLocation'>true</b:widget-setting>
+                  <b:widget-setting name='postLabelsLabel'/>
+                  <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+                  <b:widget-setting name='postsPerAd'>3</b:widget-setting>
+                  <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+                  <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showInlineAds'>true</b:widget-setting>
+                  <b:widget-setting name='showReactions'>false</b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main' var='top'>
+                        <!-- Blog Posts Loop -->
+                        <div class='blog-posts'>
+                            <b:loop values='data:posts' var='post'>
+                                <b:if cond='data:view.isHomepage'>
+                                    <!-- HOME PAGE POST GRID ITEM -->
+                                    <article class='post-outer'>
+                                        <div class='post-thumbnail'>
+                                            <a expr:href='data:post.url'>
+                                                <b:if cond='data:post.featuredImage'>
+                                                    <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
+                                                <b:else/>
+                                                    <img alt='no-image' src='https://placehold.co/600x400/eeeeee/cccccc?text=No+Image'/>
+                                                </b:if>
+                                            </a>
+                                            <b:if cond='data:post.labels'>
+                                                <div class='post-category'>
+                                                    <b:loop index='i' values='data:post.labels' var='label'>
+                                                        <b:if cond='data:i == 0'>
+                                                            <a expr:href='data:label.url'><data:label.name/></a>
+                                                        </b:if>
+                                                    </b:loop>
+                                                </div>
+                                            </b:if>
+                                        </div>
+                                        <h3 class='post-title'>
+                                            <a expr:href='data:post.url'><data:post.title/></a>
+                                        </h3>
+                                        <div class='post-desc'>
+                                            <b:eval expr='snippet(data:post.body, {length: 80, links: false, linebreaks: false})'/>
+                                        </div>
+                                    </article>
+                                <b:else/>
+                                    <!-- POST PAGE OR OTHERS -->
+                                    <article class='post-outer'>
+                                        <h3 class='post-title'>
+                                            <a expr:href='data:post.url'><data:post.title/></a>
+                                        </h3>
+                                        <div class='post-meta'>
+                                            <span><i class='fa-regular fa-calendar'/> <data:post.dateHeader/></span>
+                                            <span><i class='fa-regular fa-user'/> <data:post.author.name/></span>
+                                        </div>
+                                        <div class='post-body'>
+                                            <data:post.body/>
+                                        </div>
+                                    </article>
+                                </b:if>
+                            </b:loop>
+                        </div>
+                        
+                        <!-- Pager -->
+                        <b:if cond='data:newerPageUrl'>
+                            <a class='btn btn-outline' expr:href='data:newerPageUrl' style='margin-right: 10px;'>Bài mới hơn</a>
+                        </b:if>
+                        <b:if cond='data:olderPageUrl'>
+                            <a class='btn btn-outline' expr:href='data:olderPageUrl'>Bài cũ hơn</a>
+                        </b:if>
+                    </b:includable>
+                <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+                <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+                <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+                <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+                <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+                <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+                <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+                <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+                <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+                <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+                <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+                <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+                <b:includable id='comments' var='post'>
+  <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+    <b:if cond='data:post.allowComments'>
+
+      <b:include name='commentsTitle'/>
+
+      <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+        <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+      </div>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <div class='paging-control-container'>
+          <b:if cond='data:post.hasOlderLinks'>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+              <data:messages.oldest/>
+            </a>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+              <data:messages.older/>
+            </a>
+          </b:if>
+
+          <span class='comment-range-text'>
+            <data:post.commentRangeText/>
+          </span>
+
+          <b:if cond='data:post.hasNewerLinks'>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+              <data:messages.newer/>
+            </a>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+              <data:messages.newest/>
+            </a>
+          </b:if>
+        </div>
+      </b:if>
+
+      <div class='footer'>
+        <b:if cond='data:post.embedCommentForm'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='commentForm'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+        <b:else/>
+          <b:if cond='data:post.allowComments'>
+            <b:include data='post' name='addComments'/>
+          </b:if>
+        </b:if>
+      </div>
+    </b:if>
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+                <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+                <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+                <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+                <b:includable id='defaultAdUnit'>
+  <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+    <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+  </ins>
+  <script>
+   (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</b:includable>
+                <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+                <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+                <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+                <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+                <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+                <b:includable id='googlePlusShare'>
+</b:includable>
+                <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+                <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+                <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+                <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+                <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+                <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+                <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+                <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+                <b:includable id='post' var='post'>
+  <div class='post'>
+    <b:include data='post' name='postMeta'/>
+    <b:include data='post' name='postTitle'/>
+    <b:include name='headerByline'/>
+    <b:if cond='data:view.isSingleItem'>
+      <b:include data='post' name='postBody'/>
+    <b:else/>
+      <b:include data='post' name='postBodySnippet'/>
+      <b:include data='post' name='postJumpLink'/>
+    </b:if>
+    <b:include data='post' name='postFooter'/>
+  </div>
+</b:includable>
+                <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+                <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+                <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+                <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+                <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+                <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+                <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+                <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+                <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+                <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+                <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+                <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+                <b:includable id='postMetadataJSONImage'>
+  &quot;image&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+    &quot;height&quot;: 630,
+    &quot;width&quot;: 1200
+    <b:else/>
+    &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+    &quot;height&quot;: 348,
+    &quot;width&quot;: 1200
+    </b:if>
+  },
+</b:includable>
+                <b:includable id='postMetadataJSONPublisher'>
+ &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Bcons Solary&quot;,
+    &quot;logo&quot;: {
+      &quot;@type&quot;: &quot;ImageObject&quot;,
+      &quot;url&quot;: &quot;https://bcons-solary.com/wp-content/uploads/2024/11/logo-bcons-solary.png&quot;,
+      &quot;width&quot;: 206,
+      &quot;height&quot;: 60
+    }
+  },
+</b:includable>
+                <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+                <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+                <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+                <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+                <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+                <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+                <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+                <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+                <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+                <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+                <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+                <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+                <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+                <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+                <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+              </b:widget>
+            </b:section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class='footer'>
+        <div class='container'>
+            <div class='footer-grid'>
+                <div class='footer-col'>
+                    <h4>Thông Tin Dự Án Bcons Solary</h4>
+                    <p style='margin-bottom: 20px; line-height: 1.8;'>Chúng tôi cam kết cung cấp thông tin chính xác, minh bạch nhất về dự án Khu chung cư Tân Đông Hiệp do Tập đoàn Bcons phát triển. Bảng giá, sơ đồ mặt bằng và tiến độ được cập nhật liên tục.</p>
+                    <ul class='footer-contact'>
+                        <li><i class='fa-solid fa-location-dot'/>Vị trí: KP.Đông An, P.Tân Đông Hiệp, TP.Dĩ An, Bình Dương</li>
+                        <li><i class='fa-solid fa-envelope'/>Email: info.bcons247@gmail.com</li>
+                        <li><i class='fa-solid fa-globe'/>Website: bconssolary.com</li>
+                    </ul>
+                </div>
+                <div class='footer-col'>
+                    <h4>Phòng Kinh Doanh</h4>
+                    <p>Liên hệ ngay để nhận thông tin mật bằng, chính sách ưu đãi sớm nhất.</p>
+                    <div style='margin-top: 20px;'>
+                        <a class='btn btn-primary' href='tel:0833237373' style='width: 100%; display: block; margin-bottom: 10px;'>
+                            <i class='fa-solid fa-phone-volume'/> 0833237373
+                        </a>
+                        <a class='btn btn-outline' href='https://zalo.me/0833237373' style='width: 100%; display: block; border-color: #0068ff; color: #0068ff;' target='_blank'>
+                            Nhắn tin Zalo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class='footer-bottom'>
+                &amp;copy; 2026 Bản quyền thuộc về Bcons Solary.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Navigation Bar -->
+    <div class='bottom-nav-bar'>
+        <a class='nav-item nav-phone' href='tel:0833237373'>
+            <i class='fa-solid fa-phone-volume'/>
+            <span>Gọi điện</span>
+        </a>
+        <a class='nav-item nav-zalo' href='https://zalo.me/0833237373' target='_blank'>
+            <i class='fa-solid fa-comment-dots'/>
+            <span>Chat Zalo</span>
+        </a>
+        <a class='nav-item nav-price' href='#' onclick='openLeadModal(); return false;'>
+            <i class='fa-solid fa-file-invoice-dollar'/>
+            <span>Bảng Giá</span>
+        </a>
+    </div>
+
+    <script>
+        //<![CDATA[
+        // Xử lý logic Popup tự hiện sau 3 giây
+        window.addEventListener('load', function() {
+            var modal = document.getElementById("leadModal");
+            var btnClose = document.getElementById("closeModal");
+            
+            if (modal) {
+                setTimeout(function() {
+                    modal.classList.add("active");
+                }, 3000);
+            }
+
+            function closeModalFunc() {
+                if(modal) modal.classList.remove("active");
+            }
+
+            if(btnClose) {
+                btnClose.addEventListener("click", closeModalFunc);
+            }
+
+            window.addEventListener("click", function(event) {
+                if (event.target === modal) {
+                    closeModalFunc();
+                }
+            });
+        });
+
+        function openLeadModal() {
+            var modal = document.getElementById('leadModal');
+            if (modal) {
+                modal.classList.add('active');
+            }
+        }
+
+        // Mở/Đóng Menu Trình duyệt Mobile
+        function toggleMenu() {
+            var menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+
+        // Đổ bóng và làm mờ Header khi cuộn chuột
+        window.addEventListener('scroll', function() {
+            var header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 15px rgba(0,0,0,0.1)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.9)';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Hiệu ứng cuộn mượt (Smooth Scroll) cho các thẻ Anchor
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    var target = document.querySelector(this.getAttribute('href'));
+                    if(target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        // Đóng menu nếu đang mở trên Mobile
+                        document.getElementById('nav-menu').classList.remove('active');
+                    }
+                }
+            });
+        });
+
+        // Xử lý gửi Form về Google Sheets
+        // Thay url bên dưới bằng URL Web App của bạn sau khi deploy Apps Script
+        var scriptURL = 'https://script.google.com/macros/s/AKfycbylnz9n9o6YrG-jKyb-umGbgqvEyj5Olp66jhrMGrctYylWPDUZBTMOgmp0n-oLvDVm/exec';
+        var forms = document.querySelectorAll('.g-sheet-form');
+
+        forms.forEach(function(form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                if (scriptURL === 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') {
+                    alert('Bạn cần cấu hình link Web App của Google Apps Script trong Code trước!');
+                    return;
+                }
+                
+                var submitBtn = form.querySelector('.submit-btn');
+                var originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
+                submitBtn.disabled = true;
+
+                fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                    .then(function(response) {
+                        alert('Đăng ký thành công! Chúng tôi sẽ gửi tài liệu qua Zalo sớm nhất.');
+                        form.reset();
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // Đóng modal nếu form nằm trong popup
+                        var modal = document.getElementById('leadModal');
+                        if(modal && modal.classList.contains('active')) {
+                            modal.classList.remove('active');
+                            sessionStorage.setItem('bconsPopupClosed', 'true');
+                        }
+                    })
+                    .catch(function(error) {
+                        console.error('Error!', error.message);
+                        alert('Lỗi kết nối! Vui lòng thử lại sau hoặc gọi Hotline.');
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    });
+            });
+        });
+        //]]>
+    </script>
+</body>
+</html>
